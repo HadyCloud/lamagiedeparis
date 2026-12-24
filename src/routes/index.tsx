@@ -6,7 +6,6 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Arch, Ornament, SectionHead, Stars, BUSINESS, useReveal } from "@/components/brand";
 import { SITE_URL } from "@/lib/site";
 import { videoUrl } from "@/lib/video-url";
-import hero from "@/assets/hero.jpg";
 import heroClip from "@/assets/clip_hero.mp4";
 import sigBriocheFromageTresse from "@/assets/sig2-brioche-fromage-tresse.webp";
 import sigBriochePoulet from "@/assets/sig2-brioche-poulet.webp";
@@ -94,7 +93,7 @@ function Index() {
           muted
           loop
           playsInline
-          poster={hero}
+          preload="auto"
           aria-label={t("home.hero.videoAlt")}
           className="absolute inset-0 w-full h-full object-cover"
         >
