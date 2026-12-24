@@ -1,5 +1,3 @@
 {
-  "name": "lamagiedeparis",
-  // Builds of branches other than main run `wrangler preview`, which needs this block, even empty.
-  "previews": {},
+  "name": "lamagiedeparis"
 }
