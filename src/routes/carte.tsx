@@ -3,26 +3,9 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Ornament, SectionHead, useReveal, Arch, BUSINESS } from "@/components/brand";
 import { SITE_URL } from "@/lib/site";
-import catBrioches from "@/assets/cat-brioches.webp";
-import catPancakesSales from "@/assets/cat-pancakes-sales.webp";
-import catPancakesSucres from "@/assets/cat-pancakes-sucres.webp";
-import catCookiesDouceurs from "@/assets/cat-cookies-douceurs.webp";
-import catChaudes from "@/assets/cat-chaudes.webp";
-import catFraiches from "@/assets/cat-fraiches.webp";
-import catGlacees from "@/assets/cat-glacees.webp";
-import briocheHoumous from "@/assets/brioche-houmous.webp";
-import briocheSaumon from "@/assets/brioche-saumon.webp";
-import briocheCrevettes from "@/assets/brioche-crevettes.webp";
-import briocheFromageTresse from "@/assets/brioche-fromage-tresse.webp";
-import briochePoulet from "@/assets/brioche-poulet.webp";
-import briocheTruffe from "@/assets/brioche-truffe.webp";
-import briocheLabneh from "@/assets/brioche-labneh.webp";
-import pancakesSaumon from "@/assets/pancakes-saumon.webp";
-import pancakesCrevettes from "@/assets/pancakes-crevettes.webp";
-import pancakesLabneh from "@/assets/pancakes-labneh.webp";
-import pancakesNoisette from "@/assets/pancakes-noisette.webp";
-import pancakesFruitsFrais from "@/assets/pancakes-fruits-frais.webp";
-import pancakesDubai from "@/assets/pancakes-dubai.webp";
+import { MenuText } from "@/components/menu-text";
+import { CATEGORIES, formatPrice, menuText, photoUrl, pricesText } from "@/lib/carte";
+import type { Item } from "@/lib/carte-schema";
 
 export const Route = createFileRoute("/carte")({
   validateSearch: (search: Record<string, unknown>): { cat?: string } => ({
@@ -42,149 +25,22 @@ export const Route = createFileRoute("/carte")({
   component: CartePage,
 });
 
-type Dish = {
-  key: string;
-  price: string;
-  img?: string;
-  signature?: boolean;
-  glutenFree?: boolean;
-  vegetarian?: boolean;
-  lactoseFree?: boolean;
-};
-type Category = { id: string; roman: string; kind: "food" | "drink"; img: string; dishes: Dish[]; noteKey?: string };
+const ROMAN = ["I.", "II.", "III.", "IV.", "V.", "VI.", "VII.", "VIII.", "IX.", "X."];
 
-const CATEGORIES: Category[] = [
-  {
-    id: "brioches",
-    roman: "I.",
-    kind: "food",
-    img: catBrioches,
-    dishes: [
-      { key: "houmous", price: "14,90 €", img: briocheHoumous, glutenFree: false, vegetarian: true, lactoseFree: false },
-      { key: "saumon", price: "14,90 €", img: briocheSaumon, signature: true, glutenFree: false, vegetarian: false, lactoseFree: false },
-      { key: "crevettes", price: "18,90 €", img: briocheCrevettes, glutenFree: false, vegetarian: false, lactoseFree: false },
-      { key: "fromageTresse", price: "14,90 €", img: briocheFromageTresse, glutenFree: false, vegetarian: true, lactoseFree: false },
-      { key: "poulet", price: "16,50 €", img: briochePoulet, glutenFree: false, vegetarian: false, lactoseFree: false },
-      { key: "truffe", price: "18,90 €", img: briocheTruffe, glutenFree: false, vegetarian: true, lactoseFree: false },
-      { key: "labneh", price: "13,90 €", img: briocheLabneh, glutenFree: false, vegetarian: true, lactoseFree: false },
-    ],
-  },
-  {
-    id: "pancakes-sales",
-    roman: "II.",
-    kind: "food",
-    img: catPancakesSales,
-    dishes: [
-      { key: "saumon", price: "2p 13,90 € · 3p 15,50 €", img: pancakesSaumon, glutenFree: false, vegetarian: false, lactoseFree: false },
-      { key: "crevettes", price: "18,90 €", img: pancakesCrevettes, glutenFree: false, vegetarian: false, lactoseFree: false },
-      { key: "labneh", price: "13,90 €", img: pancakesLabneh, glutenFree: false, vegetarian: true, lactoseFree: false },
-    ],
-    noteKey: "pancakes-sales",
-  },
-  {
-    id: "pancakes-sucres",
-    roman: "III.",
-    kind: "food",
-    img: catPancakesSucres,
-    dishes: [
-      { key: "cremeNoisette", price: "2p 13,00 € · 3p 14,50 €", img: pancakesNoisette, glutenFree: false, vegetarian: true, lactoseFree: false },
-      { key: "fruitsFrais", price: "2p 13,00 € · 3p 14,50 €", img: pancakesFruitsFrais, glutenFree: false, vegetarian: true, lactoseFree: false },
-      { key: "dubai", price: "2p 15,00 € · 3p 16,50 €", img: pancakesDubai, signature: true, glutenFree: false, vegetarian: true, lactoseFree: false },
-    ],
-  },
-  {
-    id: "cookies",
-    roman: "IV.",
-    kind: "food",
-    img: catCookiesDouceurs,
-    dishes: [
-      { key: "pecan", price: "4,00 €", glutenFree: false, vegetarian: true, lactoseFree: false },
-      { key: "pistache", price: "4,00 €", glutenFree: false, vegetarian: true, lactoseFree: false },
-      { key: "chocoBlancNoir", price: "3,50 €", glutenFree: false, vegetarian: true, lactoseFree: false },
-      { key: "croissant", price: "2,00 €", glutenFree: false, vegetarian: true, lactoseFree: false },
-    ],
-  },
-  {
-    id: "chaudes",
-    roman: "V.",
-    kind: "drink",
-    img: catChaudes,
-    dishes: [
-      { key: "espresso", price: "2,50 €", glutenFree: true, vegetarian: true, lactoseFree: true },
-      { key: "doubleEspresso", price: "4,00 €", glutenFree: true, vegetarian: true, lactoseFree: true },
-      { key: "americano", price: "4,00 €", glutenFree: true, vegetarian: true, lactoseFree: true },
-      { key: "macchiato", price: "3,00 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "flatWhite", price: "5,50 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "latte", price: "5,00 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "cappuccino", price: "4,50 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "chaiLatteCafe", price: "5,50 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "chaiLatte", price: "5,00 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "matchaLatte", price: "5,50 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "matchaLatteSesame", price: "6,00 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "matchaLatteCollagene", price: "6,50 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "mochaChocolat", price: "7,00 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "chocolatViennois", price: "7,00 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "chocolatChaud", price: "6,50 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "theInfusions", price: "5,00 €", glutenFree: true, vegetarian: true, lactoseFree: true },
-    ],
-    noteKey: "chaudesGlacees",
-  },
-  {
-    id: "fraiches",
-    roman: "VI.",
-    kind: "drink",
-    img: catFraiches,
-    dishes: [
-      { key: "virginMojito", price: "5,50 €", glutenFree: true, vegetarian: true, lactoseFree: true },
-      { key: "virginMojitoFraise", price: "6,00 €", glutenFree: true, vegetarian: true, lactoseFree: true },
-      { key: "jusOrangeHibiscus", price: "6,00 €", glutenFree: true, vegetarian: true, lactoseFree: true },
-      { key: "jusOrangePresse", price: "5,50 €", glutenFree: true, vegetarian: true, lactoseFree: true },
-      { key: "jusGrenadeBio", price: "5,50 €", glutenFree: true, vegetarian: true, lactoseFree: true },
-      { key: "eauMinerale", price: "2,50 €", glutenFree: true, vegetarian: true, lactoseFree: true },
-      { key: "eauGazeuse", price: "4,00 €", glutenFree: true, vegetarian: true, lactoseFree: true },
-      { key: "cocaCola", price: "3,50 €", glutenFree: true, vegetarian: true, lactoseFree: true },
-    ],
-  },
-  {
-    id: "glacees",
-    roman: "VII.",
-    kind: "drink",
-    img: catGlacees,
-    dishes: [
-      { key: "americanoGlace", price: "4,00 €", glutenFree: true, vegetarian: true, lactoseFree: true },
-      { key: "flatWhiteGlace", price: "5,50 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "chocolatGlace", price: "6,50 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "theGlacePeche", price: "5,00 €", glutenFree: true, vegetarian: true, lactoseFree: true },
-      { key: "latteGlace", price: "5,00 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "chaiLatteGlace", price: "5,00 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "mochaChocolatGlace", price: "7,00 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "chaiLatteCafeGlace", price: "5,50 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "matchaLatteGlace", price: "5,50 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "matchaLatteGlaceFraise", price: "6,00 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "matchaLatteGlaceCollagene", price: "6,50 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-      { key: "matchaLatteGlaceSesame", price: "6,00 €", glutenFree: true, vegetarian: true, lactoseFree: false },
-    ],
-    noteKey: "chaudesGlacees",
-  },
-];
+const FILTERS = ["glutenFree", "vegetarian", "lactoseFree"] as const;
 
 function CartePage() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const lang = i18n.language;
   const { cat } = Route.useSearch();
   const initial = CATEGORIES.some((c) => c.id === cat) ? (cat as string) : CATEGORIES[0].id;
   const [active, setActive] = useState<string>(initial);
   const [filters, setFilters] = useState({ glutenFree: false, vegetarian: false, lactoseFree: false });
   const current = CATEGORIES.find((c) => c.id === active)!;
-  const dishes = current.dishes.filter((d) => {
-    if (filters.glutenFree && !d.glutenFree) return false;
-    if (filters.vegetarian && !d.vegetarian) return false;
-    if (filters.lactoseFree && !d.lactoseFree) return false;
-    return true;
-  });
+  const roman = ROMAN[CATEGORIES.indexOf(current)];
+  const dishes = current.items.filter((d) => FILTERS.every((f) => !filters[f] || d.tags?.includes(f)));
   const anyFilterActive = filters.glutenFree || filters.vegetarian || filters.lactoseFree;
   const ref = useReveal();
-  const dishName = (categoryId: string, key: string) => t(`carte.dishes.${categoryId}.${key}.name`);
-  const dishDesc = (categoryId: string, key: string) => t(`carte.dishes.${categoryId}.${key}.desc`, { defaultValue: "" });
 
   return (
     <div ref={ref} className="bg-damask">
@@ -229,10 +85,10 @@ function CartePage() {
                 }`}
               >
                 <div className="cat-circle">
-                  <img src={c.img} alt="" loading="lazy" />
+                  <img src={photoUrl(c.site.photo)} alt="" loading="lazy" />
                 </div>
                 <span className="cat-label font-[family-name:var(--font-label)] uppercase tracking-[0.2em] text-[0.6rem] text-[color:var(--cream)]/70 text-center leading-tight">
-                  {t(`carte.categoryLabels.${c.id}`)}
+                  <MenuText text={c.name} />
                 </span>
               </button>
             );
@@ -243,7 +99,7 @@ function CartePage() {
           {/* Desktop left rail */}
           <aside className="hidden md:block sticky top-28 self-start" role="tablist" aria-label={t("carte.categoriesLabel")}>
             <ul className="flex flex-col gap-3">
-              {CATEGORIES.map((c) => {
+              {CATEGORIES.map((c, i) => {
                 const isActive = c.id === active;
                 return (
                   <li key={c.id}>
@@ -259,12 +115,12 @@ function CartePage() {
                       }`}
                     >
                       <div className="cat-circle">
-                        <img src={c.img} alt="" loading="lazy" />
+                        <img src={photoUrl(c.site.photo)} alt="" loading="lazy" />
                       </div>
                       <div>
-                        <div className="font-[family-name:var(--font-label)] text-[color:var(--gold)] text-xs tracking-[0.2em]">{c.roman}</div>
+                        <div className="font-[family-name:var(--font-label)] text-[color:var(--gold)] text-xs tracking-[0.2em]">{ROMAN[i]}</div>
                         <div className="cat-label font-[family-name:var(--font-display)] italic text-2xl text-[color:var(--cream)] group-hover:text-[color:var(--gold-light)] transition-colors">
-                          {t(`carte.categoryLabels.${c.id}`)}
+                          <MenuText text={c.name} />
                         </div>
                       </div>
                     </button>
@@ -278,23 +134,17 @@ function CartePage() {
           <div>
             <div className="flex flex-wrap items-baseline justify-between gap-4">
               <div className="flex items-baseline gap-4">
-                <span className="font-[family-name:var(--font-label)] text-[color:var(--gold)] tracking-[0.25em]">{current.roman}</span>
-                <h2 className="display italic text-4xl sm:text-5xl text-[color:var(--cream)]">{t(`carte.categoryLabels.${current.id}`)}</h2>
+                <span className="font-[family-name:var(--font-label)] text-[color:var(--gold)] tracking-[0.25em]">{roman}</span>
+                <h2 className="display italic text-4xl sm:text-5xl text-[color:var(--cream)]"><MenuText text={current.name} /></h2>
               </div>
               <div className="flex flex-wrap gap-2 shrink-0">
-                {(
-                  [
-                    { key: "glutenFree", label: t("carte.filters.glutenFree") },
-                    { key: "vegetarian", label: t("carte.filters.vegetarian") },
-                    { key: "lactoseFree", label: t("carte.filters.lactoseFree") },
-                  ] as const
-                ).map((f) => {
-                  const on = filters[f.key];
+                {FILTERS.map((f) => {
+                  const on = filters[f];
                   return (
                     <button
-                      key={f.key}
+                      key={f}
                       type="button"
-                      onClick={() => setFilters((prev) => ({ ...prev, [f.key]: !prev[f.key] }))}
+                      onClick={() => setFilters((prev) => ({ ...prev, [f]: !prev[f] }))}
                       aria-pressed={on}
                       className={`rounded-full border px-2.5 py-1 font-[family-name:var(--font-label)] text-[0.55rem] uppercase tracking-[0.1em] transition-colors ${
                         on
@@ -302,7 +152,7 @@ function CartePage() {
                           : "border-[color:var(--gold)]/40 text-[color:var(--cream)]/70 hover:border-[color:var(--gold)]"
                       }`}
                     >
-                      {f.label}
+                      {t(`carte.filters.${f}`)}
                     </button>
                   );
                 })}
@@ -314,58 +164,52 @@ function CartePage() {
               <p className="mt-12 text-[color:var(--cream)]/60 italic">
                 {anyFilterActive ? t("carte.empty.filtered") : t("carte.empty.none")}
               </p>
-            ) : current.kind === "food" ? (
+            ) : current.site.layout === "food" ? (
               <div className="mt-12 grid sm:grid-cols-2 gap-x-10 gap-y-12">
-                {dishes.map((d) => {
-                  const name = dishName(current.id, d.key);
-                  const desc = dishDesc(current.id, d.key);
-                  return (
-                    <article key={d.key} className="rise flex gap-5 items-start">
-                      {d.img ? (
-                        <div className="w-24 sm:w-28 shrink-0">
-                          <Arch src={d.img} alt={name} className="aspect-[3/4]" thin />
-                        </div>
-                      ) : null}
-                      <div className="flex-1 min-w-0 pt-1">
-                        {d.signature ? (
-                          <div className="eyebrow text-[0.6rem] mb-1">{t("common.signature")}</div>
-                        ) : null}
-                        <div className="leader">
-                          <span className="dish font-[family-name:var(--font-display)] italic text-xl leading-tight">{name}</span>
-                          <span className="dots" aria-hidden />
-                          <span className="price">{d.price}</span>
-                        </div>
-                        {desc ? (
-                          <p className="mt-2 text-[color:var(--cream)]/70 text-sm italic">{desc}</p>
-                        ) : null}
+                {dishes.map((d) => (
+                  <article key={d.id} className="rise flex gap-5 items-start">
+                    {d.photo ? (
+                      <div className="w-24 sm:w-28 shrink-0">
+                        <Arch src={photoUrl(d.photo.small)} alt={menuText(d.name, lang)} className="aspect-[3/4]" thin />
                       </div>
-                    </article>
-                  );
-                })}
+                    ) : null}
+                    <div className="flex-1 min-w-0 pt-1">
+                      {d.tags?.includes("signature") ? (
+                        <div className="eyebrow text-[0.6rem] mb-1">{t("common.signature")}</div>
+                      ) : null}
+                      <div className="leader">
+                        <span className="dish font-[family-name:var(--font-display)] italic text-xl leading-tight"><MenuText text={d.name} /></span>
+                        <span className="dots" aria-hidden />
+                        <span className="price">{pricesText(d, lang)}</span>
+                      </div>
+                      {d.description ? (
+                        <p className="mt-2 text-[color:var(--cream)]/70 text-sm italic"><MenuText text={d.description} /></p>
+                      ) : null}
+                      <Extras d={d} className="mt-2 text-[color:var(--gold-light)]/80 text-sm italic" />
+                    </div>
+                  </article>
+                ))}
               </div>
             ) : (
               <div className="mt-12 grid sm:grid-cols-2 gap-x-14 gap-y-5">
-                {dishes.map((d) => {
-                  const name = dishName(current.id, d.key);
-                  const desc = dishDesc(current.id, d.key);
-                  return (
-                    <div key={d.key} className="rise">
-                      <div className="leader">
-                        <span className="dish font-[family-name:var(--font-display)] italic text-xl">{name}</span>
-                        <span className="dots" aria-hidden />
-                        <span className="price">{d.price}</span>
-                      </div>
-                      {desc ? (
-                        <p className="mt-1 text-[color:var(--cream)]/60 text-xs italic">{desc}</p>
-                      ) : null}
+                {dishes.map((d) => (
+                  <div key={d.id} className="rise">
+                    <div className="leader">
+                      <span className="dish font-[family-name:var(--font-display)] italic text-xl"><MenuText text={d.name} /></span>
+                      <span className="dots" aria-hidden />
+                      <span className="price">{pricesText(d, lang)}</span>
                     </div>
-                  );
-                })}
+                    {d.description ? (
+                      <p className="mt-1 text-[color:var(--cream)]/60 text-xs italic"><MenuText text={d.description} /></p>
+                    ) : null}
+                    <Extras d={d} className="mt-1 text-[color:var(--gold-light)]/80 text-xs italic" />
+                  </div>
+                ))}
               </div>
             )}
 
-            {current.noteKey ? (
-              <p className="mt-10 text-xs text-[color:var(--gold-light)]/80 italic">{t(`carte.notes.${current.noteKey}`)}</p>
+            {current.site.note ? (
+              <p className="mt-10 text-xs text-[color:var(--gold-light)]/80 italic">{t(`carte.notes.${current.site.note}`)}</p>
             ) : null}
 
             <p className="mt-16 text-xs text-[color:var(--cream)]/50 italic border-t border-[color:var(--gold)]/25 pt-6">
@@ -375,5 +219,23 @@ function CartePage() {
         </div>
       </section>
     </div>
+  );
+}
+
+/** What can be added to a dish: "Suppléments : œuf poché +1,50 €". */
+function Extras({ d, className }: { d: Item; className: string }) {
+  const { t } = useTranslation();
+  if (!d.addons?.length) return null;
+  return (
+    <p className={className}>
+      {t("carte.extras")}{" "}
+      {d.addons.map((a, i) => (
+        <span key={a.name.fr}>
+          {i ? " · " : ""}
+          <MenuText text={a.name} />{" "}
+          <span className="whitespace-nowrap">+{formatPrice(a.amount)}</span>
+        </span>
+      ))}
+    </p>
   );
 }

@@ -1,0 +1,1233 @@
+{
+  "version": 1,
+  "languages": [
+    "fr",
+    "en",
+    "es"
+  ],
+  "tags": {
+    "signature": "Signature",
+    "vegetarian": "Végétarien",
+    "glutenFree": "Sans gluten",
+    "lactoseFree": "Sans lactose"
+  },
+  "categories": [
+    {
+      "id": "brioches",
+      "name": {
+        "fr": "Brioches Toastées",
+        "en": "Toasted Brioches",
+        "es": "Brioches Tostadas"
+      },
+      "site": {
+        "layout": "food",
+        "photo": "src/assets/cat-brioches.webp"
+      },
+      "items": [
+        {
+          "id": "brioche-houmous",
+          "name": {
+            "fr": "Brioche Toastée au Houmous",
+            "en": "Toasted Hummus Brioche",
+            "es": "Brioche Tostada con Hummus"
+          },
+          "description": {
+            "fr": "Purée de pois chiches, citron, curcuma, poivre sauvage, pousses d'épinards, roquette, mélasse de grenade, tomates, concombre, brioche maison chaude.",
+            "en": "Chickpea purée, lemon, turmeric, wild pepper, baby spinach, arugula, pomegranate molasses, tomatoes, cucumber, warm house-made brioche.",
+            "es": "Puré de garbanzos, limón, cúrcuma, pimienta silvestre, brotes de espinaca, rúcula, melaza de granada, tomates, pepino, brioche casera caliente."
+          },
+          "prices": [
+            {
+              "amount": 1490
+            }
+          ],
+          "tags": [
+            "vegetarian"
+          ],
+          "photo": {
+            "small": "src/assets/brioche-houmous.webp",
+            "large": "src/assets/brioche-houmous.webp"
+          }
+        },
+        {
+          "id": "brioche-saumon",
+          "name": {
+            "fr": "Brioche Toastée au Saumon",
+            "en": "Toasted Salmon Brioche",
+            "es": "Brioche Tostada con Salmón"
+          },
+          "description": {
+            "fr": "Purée d'avocat, saumon fumé, pousses d'épinards, roquette, œuf poché de plein air, sauce hollandaise, brioche maison chaude.",
+            "en": "Avocado purée, smoked salmon, baby spinach, arugula, free-range poached egg, hollandaise sauce, warm house-made brioche.",
+            "es": "Puré de aguacate, salmón ahumado, brotes de espinaca, rúcula, huevo escalfado campero, salsa holandesa, brioche casera caliente."
+          },
+          "prices": [
+            {
+              "amount": 1490
+            }
+          ],
+          "tags": [
+            "signature"
+          ],
+          "photo": {
+            "small": "src/assets/brioche-saumon.webp",
+            "large": "src/assets/brioche-saumon.webp"
+          }
+        },
+        {
+          "id": "brioche-crevettes",
+          "name": {
+            "fr": "Brioche Toastée aux Crevettes",
+            "en": "Toasted Shrimp Brioche",
+            "es": "Brioche Tostada con Gambas"
+          },
+          "description": {
+            "fr": "Purée d'avocat, crevettes, ciboulette, aneth, citron, sauce blanche maison, pousses d'épinards, roquette, œuf poché de plein air, brioche maison chaude.",
+            "en": "Avocado purée, shrimp, chives, dill, lemon, house white sauce, baby spinach, arugula, free-range poached egg, warm house-made brioche.",
+            "es": "Puré de aguacate, gambas, cebollino, eneldo, limón, salsa blanca casera, brotes de espinaca, rúcula, huevo escalfado campero, brioche casera caliente."
+          },
+          "prices": [
+            {
+              "amount": 1890
+            }
+          ],
+          "photo": {
+            "small": "src/assets/brioche-crevettes.webp",
+            "large": "src/assets/brioche-crevettes.webp"
+          }
+        },
+        {
+          "id": "brioche-fromage-tresse",
+          "name": {
+            "fr": "Brioche Toastée Fromage Tressé",
+            "en": "Toasted Braided Cheese Brioche",
+            "es": "Brioche Tostada con Queso Trenzado"
+          },
+          "description": {
+            "fr": "Purée d'avocat, pesto, fromage tressé, tomates cerises, tomates confites, œuf poché de plein air, pousses d'épinards, roquette, sauce hollandaise, brioche maison chaude.",
+            "en": "Avocado purée, pesto, braided cheese, cherry tomatoes, slow-roasted tomatoes, free-range poached egg, baby spinach, arugula, hollandaise sauce, warm house-made brioche.",
+            "es": "Puré de aguacate, pesto, queso trenzado, tomates cherry, tomates confitados, huevo escalfado campero, brotes de espinaca, rúcula, salsa holandesa, brioche casera caliente."
+          },
+          "prices": [
+            {
+              "amount": 1490
+            }
+          ],
+          "tags": [
+            "vegetarian"
+          ],
+          "photo": {
+            "small": "src/assets/brioche-fromage-tresse.webp",
+            "large": "src/assets/brioche-fromage-tresse.webp"
+          },
+          "featured": true
+        },
+        {
+          "id": "brioche-poulet",
+          "name": {
+            "fr": "Brioche Toastée Poulet",
+            "en": "Toasted Chicken Brioche",
+            "es": "Brioche Tostada con Pollo"
+          },
+          "description": {
+            "fr": "Purée d'avocat, filet de poulet rôti, pickles, pesto, tomates séchées, pousses d'épinards, sauce hollandaise à la truffe, brioche maison chaude.",
+            "en": "Avocado purée, roasted chicken fillet, pickles, pesto, sun-dried tomatoes, baby spinach, truffle hollandaise sauce, warm house-made brioche.",
+            "es": "Puré de aguacate, filete de pollo asado, pepinillos encurtidos, pesto, tomates secos, brotes de espinaca, salsa holandesa a la trufa, brioche casera caliente."
+          },
+          "prices": [
+            {
+              "amount": 1650
+            }
+          ],
+          "photo": {
+            "small": "src/assets/brioche-poulet.webp",
+            "large": "src/assets/brioche-poulet.webp"
+          },
+          "featured": true
+        },
+        {
+          "id": "brioche-truffe",
+          "name": {
+            "fr": "Brioche Toastée à la Truffe",
+            "en": "Toasted Truffle Brioche",
+            "es": "Brioche Tostada con Trufa"
+          },
+          "description": {
+            "fr": "Purée d'avocat, champignons sautés à la truffe, pousses d'épinards, roquette, œuf poché de plein air, sauce hollandaise, brioche maison chaude.",
+            "en": "Avocado purée, sautéed mushrooms with truffle, baby spinach, arugula, free-range poached egg, hollandaise sauce, warm house-made brioche.",
+            "es": "Puré de aguacate, champiñones salteados a la trufa, brotes de espinaca, rúcula, huevo escalfado campero, salsa holandesa, brioche casera caliente."
+          },
+          "prices": [
+            {
+              "amount": 1890
+            }
+          ],
+          "tags": [
+            "vegetarian"
+          ],
+          "photo": {
+            "small": "src/assets/brioche-truffe.webp",
+            "large": "src/assets/brioche-truffe.webp"
+          }
+        },
+        {
+          "id": "brioche-labneh",
+          "name": {
+            "fr": "Brioche Toastée au Labneh",
+            "en": "Toasted Labneh Brioche",
+            "es": "Brioche Tostada con Labneh"
+          },
+          "description": {
+            "fr": "Avocat, labneh, tomates cerises, concombre, menthe, roquette, huile d'olive, paprika, œuf poché de plein air, brioche maison chaude.",
+            "en": "Avocado, labneh, cherry tomatoes, cucumber, mint, arugula, olive oil, paprika, free-range poached egg, warm house-made brioche.",
+            "es": "Aguacate, labneh, tomates cherry, pepino, menta, rúcula, aceite de oliva, pimentón, huevo escalfado campero, brioche casera caliente."
+          },
+          "prices": [
+            {
+              "amount": 1390
+            }
+          ],
+          "tags": [
+            "vegetarian"
+          ],
+          "photo": {
+            "small": "src/assets/brioche-labneh.webp",
+            "large": "src/assets/brioche-labneh.webp"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pancakes-sales",
+      "name": {
+        "fr": "Pancakes Salés",
+        "en": "Savory Pancakes",
+        "es": "Pancakes Salados"
+      },
+      "priceLabels": [
+        {
+          "fr": "2p",
+          "en": "2p",
+          "es": "2p"
+        },
+        {
+          "fr": "3p",
+          "en": "3p",
+          "es": "3p"
+        }
+      ],
+      "site": {
+        "layout": "food",
+        "photo": "src/assets/cat-pancakes-sales.webp",
+        "note": "pancakes-sales"
+      },
+      "items": [
+        {
+          "id": "pancakes-saumon",
+          "name": {
+            "fr": "Pancakes Saumon",
+            "en": "Salmon Pancakes",
+            "es": "Pancakes de Salmón"
+          },
+          "description": {
+            "fr": "Purée d'avocat, sirop d'érable, saumon fumé, épinards frais, œuf poché de plein air.",
+            "en": "Avocado purée, maple syrup, smoked salmon, fresh spinach, free-range poached egg.",
+            "es": "Puré de aguacate, sirope de arce, salmón ahumado, espinacas frescas, huevo escalfado campero."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "2p",
+                "en": "2p",
+                "es": "2p"
+              },
+              "amount": 1390
+            },
+            {
+              "label": {
+                "fr": "3p",
+                "en": "3p",
+                "es": "3p"
+              },
+              "amount": 1550
+            }
+          ],
+          "photo": {
+            "small": "src/assets/pancakes-saumon.webp",
+            "large": "src/assets/pancakes-saumon.webp"
+          }
+        },
+        {
+          "id": "pancakes-crevettes",
+          "name": {
+            "fr": "Pancakes Crevettes",
+            "en": "Shrimp Pancakes",
+            "es": "Pancakes de Gambas"
+          },
+          "description": {
+            "fr": "Purée d'avocat, sirop d'érable, crevettes, ciboulette, aneth, citron, sauce blanche maison, pousses d'épinards, roquette, œuf poché de plein air.",
+            "en": "Avocado purée, maple syrup, shrimp, chives, dill, lemon, house white sauce, baby spinach, arugula, free-range poached egg.",
+            "es": "Puré de aguacate, sirope de arce, gambas, cebollino, eneldo, limón, salsa blanca casera, brotes de espinaca, rúcula, huevo escalfado campero."
+          },
+          "prices": [
+            {
+              "amount": 1890
+            }
+          ],
+          "photo": {
+            "small": "src/assets/pancakes-crevettes.webp",
+            "large": "src/assets/pancakes-crevettes.webp"
+          }
+        },
+        {
+          "id": "pancakes-labneh",
+          "name": {
+            "fr": "Pancakes Labneh",
+            "en": "Pancakes Labneh",
+            "es": "Pancakes de Labneh"
+          },
+          "description": {
+            "fr": "Avocat, labneh, tomates cerises, concombre, menthe, roquette, huile d'olive, paprika, œuf poché de plein air.",
+            "en": "Avocado, labneh, cherry tomatoes, cucumber, mint, arugula, olive oil, paprika, free-range poached egg.",
+            "es": "Aguacate, labneh, tomates cherry, pepino, menta, rúcula, aceite de oliva, pimentón, huevo escalfado campero."
+          },
+          "prices": [
+            {
+              "amount": 1390
+            }
+          ],
+          "tags": [
+            "vegetarian"
+          ],
+          "photo": {
+            "small": "src/assets/pancakes-labneh.webp",
+            "large": "src/assets/pancakes-labneh.webp"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pancakes-sucres",
+      "name": {
+        "fr": "Pancakes Sucrés",
+        "en": "Sweet Pancakes",
+        "es": "Pancakes Dulces"
+      },
+      "priceLabels": [
+        {
+          "fr": "2p",
+          "en": "2p",
+          "es": "2p"
+        },
+        {
+          "fr": "3p",
+          "en": "3p",
+          "es": "3p"
+        }
+      ],
+      "site": {
+        "layout": "food",
+        "photo": "src/assets/cat-pancakes-sucres.webp"
+      },
+      "items": [
+        {
+          "id": "pancakes-creme-noisette",
+          "name": {
+            "fr": "Pancakes Crème de Noisette",
+            "en": "Pancakes with Hazelnut Cream",
+            "es": "Pancakes de Crema de Avellana"
+          },
+          "description": {
+            "fr": "Crème de noisette maison, sirop d'érable, sauce chocolat, amandes torréfiées, chantilly à la vanille de Madagascar.",
+            "en": "Homemade hazelnut cream, maple syrup, chocolate sauce, roasted almonds, Madagascar vanilla whipped cream.",
+            "es": "Crema de avellana casera, sirope de arce, salsa de chocolate, almendras tostadas, nata montada de vainilla de Madagascar."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "2p",
+                "en": "2p",
+                "es": "2p"
+              },
+              "amount": 1300
+            },
+            {
+              "label": {
+                "fr": "3p",
+                "en": "3p",
+                "es": "3p"
+              },
+              "amount": 1450
+            }
+          ],
+          "tags": [
+            "vegetarian"
+          ],
+          "photo": {
+            "small": "src/assets/pancakes-noisette.webp",
+            "large": "src/assets/pancakes-noisette.webp"
+          }
+        },
+        {
+          "id": "pancakes-fruits-frais",
+          "name": {
+            "fr": "Pancakes aux Fruits Frais",
+            "en": "Pancakes with Fresh Fruit",
+            "es": "Pancakes con Frutas Frescas"
+          },
+          "description": {
+            "fr": "Sirop d'érable, fruits frais de saison, amandes torréfiées, chantilly à la vanille de Madagascar.",
+            "en": "Maple syrup, seasonal fresh fruits, roasted almonds, Madagascar vanilla whipped cream.",
+            "es": "Sirope de arce, frutas frescas de temporada, almendras tostadas, nata montada de vainilla de Madagascar."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "2p",
+                "en": "2p",
+                "es": "2p"
+              },
+              "amount": 1300
+            },
+            {
+              "label": {
+                "fr": "3p",
+                "en": "3p",
+                "es": "3p"
+              },
+              "amount": 1450
+            }
+          ],
+          "tags": [
+            "vegetarian"
+          ],
+          "photo": {
+            "small": "src/assets/pancakes-fruits-frais.webp",
+            "large": "src/assets/pancakes-fruits-frais.webp"
+          }
+        },
+        {
+          "id": "pancakes-dubai",
+          "name": {
+            "fr": "Pancakes Dubaï",
+            "en": "Pancakes Dubai",
+            "es": "Pancakes Dubái"
+          },
+          "description": {
+            "fr": "Crème pistache maison, sirop d'érable, sauce chocolat, pistaches torréfiées, kunafa grillée, chantilly à la vanille de Madagascar.",
+            "en": "Homemade pistachio cream, maple syrup, chocolate sauce, roasted pistachios, grilled kunafa, Madagascar vanilla whipped cream.",
+            "es": "Crema de pistacho casera, sirope de arce, salsa de chocolate, pistachos tostados, kunafa tostada, nata montada de vainilla de Madagascar."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "2p",
+                "en": "2p",
+                "es": "2p"
+              },
+              "amount": 1500
+            },
+            {
+              "label": {
+                "fr": "3p",
+                "en": "3p",
+                "es": "3p"
+              },
+              "amount": 1650
+            }
+          ],
+          "tags": [
+            "signature",
+            "vegetarian"
+          ],
+          "photo": {
+            "small": "src/assets/pancakes-dubai.webp",
+            "large": "src/assets/pancakes-dubai.webp"
+          },
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "cookies",
+      "name": {
+        "fr": "Cookies & Douceurs",
+        "en": "Cookies & Treats",
+        "es": "Cookies y Dulces"
+      },
+      "photos": false,
+      "site": {
+        "layout": "food",
+        "photo": "src/assets/cat-cookies-douceurs.webp"
+      },
+      "items": [
+        {
+          "id": "pecan",
+          "name": {
+            "fr": "Cookie Noix de Pécan, Chocolat au Lait & Fleur de Sel",
+            "en": "Pecan Cookie, Milk Chocolate, Fleur de Sel",
+            "es": "Cookie de Nuez Pecana, Chocolate con Leche y Flor de Sal"
+          },
+          "prices": [
+            {
+              "amount": 400
+            }
+          ],
+          "tags": [
+            "vegetarian"
+          ]
+        },
+        {
+          "id": "pistache",
+          "name": {
+            "fr": "Cookie Pistache & Chocolat au Lait",
+            "en": "Pistachio & Milk Chocolate Cookie",
+            "es": "Cookie de Pistacho y Chocolate con Leche"
+          },
+          "prices": [
+            {
+              "amount": 400
+            }
+          ],
+          "tags": [
+            "vegetarian"
+          ]
+        },
+        {
+          "id": "choco-blanc-noir",
+          "name": {
+            "fr": "Cookie Chocolat Noir & Blanc, Fleur de Sel",
+            "en": "Dark & White Chocolate & Fleur de Sel Cookie",
+            "es": "Cookie de Chocolate Negro y Blanco, Flor de Sal"
+          },
+          "prices": [
+            {
+              "amount": 350
+            }
+          ],
+          "tags": [
+            "vegetarian"
+          ]
+        },
+        {
+          "id": "croissant",
+          "name": {
+            "fr": "Croissant",
+            "en": "Croissant",
+            "es": "Croissant"
+          },
+          "prices": [
+            {
+              "amount": 200
+            }
+          ],
+          "tags": [
+            "vegetarian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chaudes",
+      "name": {
+        "fr": "Boissons Chaudes",
+        "en": "Hot Drinks",
+        "es": "Bebidas Calientes"
+      },
+      "photos": false,
+      "site": {
+        "layout": "drink",
+        "photo": "src/assets/cat-chaudes.webp",
+        "note": "chaudesGlacees"
+      },
+      "items": [
+        {
+          "id": "espresso",
+          "name": {
+            "fr": "Espresso / Allongé",
+            "en": "Espresso / Long Coffee",
+            "es": "Espresso / Café Largo"
+          },
+          "prices": [
+            {
+              "amount": 250
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree",
+            "lactoseFree"
+          ]
+        },
+        {
+          "id": "double-espresso",
+          "name": {
+            "fr": "Double Espresso",
+            "en": "Double Espresso",
+            "es": "Doble Espresso"
+          },
+          "prices": [
+            {
+              "amount": 400
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree",
+            "lactoseFree"
+          ]
+        },
+        {
+          "id": "americano",
+          "name": {
+            "fr": "Americano",
+            "en": "Americano",
+            "es": "Americano"
+          },
+          "description": {
+            "fr": "Double espresso.",
+            "en": "Double shot.",
+            "es": "Doble espresso."
+          },
+          "prices": [
+            {
+              "amount": 400
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree",
+            "lactoseFree"
+          ]
+        },
+        {
+          "id": "macchiato",
+          "name": {
+            "fr": "Macchiato",
+            "en": "Macchiato",
+            "es": "Macchiato"
+          },
+          "prices": [
+            {
+              "amount": 300
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "flat-white",
+          "name": {
+            "fr": "Flat White",
+            "en": "Flat White",
+            "es": "Flat White"
+          },
+          "description": {
+            "fr": "Double espresso.",
+            "en": "Double espresso.",
+            "es": "Doble espresso."
+          },
+          "prices": [
+            {
+              "amount": 550
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "latte",
+          "name": {
+            "fr": "Café Latte",
+            "en": "Latte",
+            "es": "Latte"
+          },
+          "prices": [
+            {
+              "amount": 500
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "cappuccino",
+          "name": {
+            "fr": "Cappuccino",
+            "en": "Cappuccino",
+            "es": "Cappuccino"
+          },
+          "prices": [
+            {
+              "amount": 450
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "chai-latte-cafe",
+          "name": {
+            "fr": "Café Chaï Latte",
+            "en": "Coffee Chai Latte",
+            "es": "Chai Latte con Café"
+          },
+          "prices": [
+            {
+              "amount": 550
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "chai-latte",
+          "name": {
+            "fr": "Chaï Latte",
+            "en": "Chai Latte",
+            "es": "Chai Latte"
+          },
+          "prices": [
+            {
+              "amount": 500
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "matcha-latte",
+          "name": {
+            "fr": "Matcha Latte (impérial)",
+            "en": "Matcha Latte",
+            "es": "Matcha Latte (Imperial)"
+          },
+          "prices": [
+            {
+              "amount": 550
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "matcha-latte-sesame",
+          "name": {
+            "fr": "Matcha Latte au Sésame Noir",
+            "en": "Matcha Latte with Black Sesame",
+            "es": "Matcha Latte con Sésamo Negro"
+          },
+          "prices": [
+            {
+              "amount": 600
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "matcha-latte-collagene",
+          "name": {
+            "fr": "Matcha Latte au Collagène & Sésame Noir",
+            "en": "Matcha Latte with Collagen & Black Sesame",
+            "es": "Matcha Latte con Colágeno y Sésamo Negro"
+          },
+          "prices": [
+            {
+              "amount": 650
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "mocha-chocolat",
+          "name": {
+            "fr": "Café Mocha au Chocolat Maison",
+            "en": "Café Mocha Chocolat (Home-made)",
+            "es": "Café Mocha con Chocolate Casero"
+          },
+          "prices": [
+            {
+              "amount": 700
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "chocolat-viennois",
+          "name": {
+            "fr": "Chocolat Viennois Maison",
+            "en": "Viennese Hot Chocolate (Home-made)",
+            "es": "Chocolate Caliente Vienés Casero"
+          },
+          "prices": [
+            {
+              "amount": 700
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "chocolat-chaud",
+          "name": {
+            "fr": "Chocolat Chaud Maison",
+            "en": "Hot Chocolate (Home-made)",
+            "es": "Chocolate Caliente Casero"
+          },
+          "prices": [
+            {
+              "amount": 650
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "the-infusions",
+          "name": {
+            "fr": "Thés & Infusions",
+            "en": "Tea & Infusions",
+            "es": "Tés e Infusiones"
+          },
+          "description": {
+            "fr": "Demandez à votre barista. Au choix : thé vert sencha, thé vert à la menthe, thé noir breakfast, thé noir earl grey, infusion rooibos vanillé.",
+            "en": "Ask your barista. Choose from: green tea sencha, mint green tea, breakfast black tea, earl grey black tea, vanilla rooibos infusion.",
+            "es": "Pregunta a tu barista. A elegir: té verde sencha, té verde a la menta, té negro breakfast, té negro earl grey, infusión de rooibos con vainilla."
+          },
+          "prices": [
+            {
+              "amount": 500
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree",
+            "lactoseFree"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fraiches",
+      "name": {
+        "fr": "Boissons Fraîches",
+        "en": "Cold Drinks",
+        "es": "Bebidas Frescas"
+      },
+      "photos": false,
+      "site": {
+        "layout": "drink",
+        "photo": "src/assets/cat-fraiches.webp"
+      },
+      "items": [
+        {
+          "id": "virgin-mojito",
+          "name": {
+            "fr": "Virgin Mojito",
+            "en": "Virgin Mojito",
+            "es": "Virgin Mojito"
+          },
+          "prices": [
+            {
+              "amount": 550
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree",
+            "lactoseFree"
+          ]
+        },
+        {
+          "id": "virgin-mojito-fraise",
+          "name": {
+            "fr": "Virgin Mojito Fraise",
+            "en": "Strawberry Virgin Mojito",
+            "es": "Virgin Mojito de Fresa"
+          },
+          "prices": [
+            {
+              "amount": 600
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree",
+            "lactoseFree"
+          ]
+        },
+        {
+          "id": "jus-orange-hibiscus",
+          "name": {
+            "fr": "Jus d'Orange Hibiscus",
+            "en": "Fresh Juice: Orange, Hibiscus & Orange Blossom",
+            "es": "Zumo de Naranja e Hibisco"
+          },
+          "description": {
+            "fr": "Orange, hibiscus et fleur d'oranger.",
+            "es": "Naranja, hibisco y flor de azahar."
+          },
+          "prices": [
+            {
+              "amount": 600
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree",
+            "lactoseFree"
+          ]
+        },
+        {
+          "id": "jus-orange-presse",
+          "name": {
+            "fr": "Jus d'Orange Pressé",
+            "en": "Freshly Squeezed Orange Juice",
+            "es": "Zumo de Naranja Natural"
+          },
+          "prices": [
+            {
+              "amount": 550
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree",
+            "lactoseFree"
+          ]
+        },
+        {
+          "id": "jus-grenade-bio",
+          "name": {
+            "fr": "Jus de Grenade Bio",
+            "en": "Organic Pomegranate Juice",
+            "es": "Zumo de Granada Ecológico"
+          },
+          "description": {
+            "fr": "Sans sucres ajoutés.",
+            "en": "No added sugar.",
+            "es": "Sin azúcares añadidos."
+          },
+          "prices": [
+            {
+              "amount": 550
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree",
+            "lactoseFree"
+          ]
+        },
+        {
+          "id": "eau-minerale",
+          "name": {
+            "fr": "Eau Evian",
+            "en": "Mineral Water",
+            "es": "Agua Evian"
+          },
+          "prices": [
+            {
+              "amount": 250
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree",
+            "lactoseFree"
+          ]
+        },
+        {
+          "id": "eau-gazeuse",
+          "name": {
+            "fr": "Eau Gazeuse (Perrier)",
+            "en": "Sparkling Water (Perrier)",
+            "es": "Agua con Gas (Perrier)"
+          },
+          "prices": [
+            {
+              "amount": 400
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree",
+            "lactoseFree"
+          ]
+        },
+        {
+          "id": "coca-cola",
+          "name": {
+            "fr": "Coca-Cola",
+            "en": "Coca-Cola",
+            "es": "Coca-Cola"
+          },
+          "prices": [
+            {
+              "amount": 350
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree",
+            "lactoseFree"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glacees",
+      "name": {
+        "fr": "Boissons Glacées",
+        "en": "Iced Drinks",
+        "es": "Bebidas Heladas"
+      },
+      "photos": false,
+      "site": {
+        "layout": "drink",
+        "photo": "src/assets/cat-glacees.webp",
+        "note": "chaudesGlacees"
+      },
+      "items": [
+        {
+          "id": "americano-glace",
+          "name": {
+            "fr": "Café Americano Glacé",
+            "en": "Iced Americano",
+            "es": "Americano Frío"
+          },
+          "prices": [
+            {
+              "amount": 400
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree",
+            "lactoseFree"
+          ]
+        },
+        {
+          "id": "flat-white-glace",
+          "name": {
+            "fr": "Flat White Glacé",
+            "en": "Iced Flat White",
+            "es": "Flat White Frío"
+          },
+          "prices": [
+            {
+              "amount": 550
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "chocolat-glace",
+          "name": {
+            "fr": "Chocolat Glacé",
+            "en": "Iced Hot Chocolate",
+            "es": "Chocolate Frío"
+          },
+          "prices": [
+            {
+              "amount": 650
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "the-glace-peche",
+          "name": {
+            "fr": "Thé Glacé Pêche",
+            "en": "Iced Tea Peach",
+            "es": "Té Frío de Melocotón"
+          },
+          "prices": [
+            {
+              "amount": 500
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree",
+            "lactoseFree"
+          ]
+        },
+        {
+          "id": "latte-glace",
+          "name": {
+            "fr": "Café Latte Glacé",
+            "en": "Iced Latte",
+            "es": "Latte Frío"
+          },
+          "prices": [
+            {
+              "amount": 500
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "chai-latte-glace",
+          "name": {
+            "fr": "Chaï Latte Glacé",
+            "en": "Iced Chai Latte",
+            "es": "Chai Latte Frío"
+          },
+          "prices": [
+            {
+              "amount": 500
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "mocha-chocolat-glace",
+          "name": {
+            "fr": "Mocha Chocolat Maison Glacé",
+            "en": "Iced Mocha Chocolat",
+            "es": "Mocha de Chocolate Casero Frío"
+          },
+          "prices": [
+            {
+              "amount": 700
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "chai-latte-cafe-glace",
+          "name": {
+            "fr": "Café Chaï Latte Glacé",
+            "en": "Iced Coffee Chai Latte",
+            "es": "Chai Latte con Café Frío"
+          },
+          "prices": [
+            {
+              "amount": 550
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "matcha-latte-glace",
+          "name": {
+            "fr": "Matcha Latte Glacé (impérial)",
+            "en": "Iced Matcha Latte",
+            "es": "Matcha Latte Frío (Imperial)"
+          },
+          "prices": [
+            {
+              "amount": 550
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "matcha-latte-glace-fraise",
+          "name": {
+            "fr": "Matcha Latte Fraise Glacé",
+            "en": "Iced Matcha Latte Strawberry",
+            "es": "Matcha Latte Frío de Fresa"
+          },
+          "description": {
+            "fr": "Le latte signature de la maison.",
+            "en": "The house's signature latte.",
+            "es": "El latte insignia de la casa."
+          },
+          "prices": [
+            {
+              "amount": 600
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "matcha-latte-glace-collagene",
+          "name": {
+            "fr": "Matcha Latte au Collagène & Sésame Noir Glacé",
+            "en": "Iced Matcha Latte with Collagen & Black Sesame",
+            "es": "Matcha Latte Frío con Colágeno y Sésamo Negro"
+          },
+          "prices": [
+            {
+              "amount": 650
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        },
+        {
+          "id": "matcha-latte-glace-sesame",
+          "name": {
+            "fr": "Matcha Latte au Sésame Noir Glacé",
+            "en": "Iced Matcha Latte with Black Sesame",
+            "es": "Matcha Latte Frío con Sésamo Negro"
+          },
+          "prices": [
+            {
+              "amount": 600
+            }
+          ],
+          "tags": [
+            "vegetarian",
+            "glutenFree"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -21,6 +21,17 @@ npm i
 npm run dev
 ```
 
+## The menu
+
+The menu is `content/carte.json`. The restaurateur edits it from "Ma carte" on locabey.com (repo `HadyCloud/reservations`, which owns the format): each publication there is a commit here.
+
+- The platform only writes this file and `public/carte-photos/`: the photos sent, and `version.json`, which tells it that a publication is online.
+- The file can also be edited by hand: the platform starts again from what is on GitHub. Prices are in cents.
+- `src/lib/carte-schema.ts` checks the file during the build: when it is not valid the build stops, and the site online does not change.
+- A text without an up-to-date translation shows in French. Hidden dishes and empty categories are not shown.
+- The three dishes of the home page take their name and price from the menu. A new photo sent from locabey.com replaces the one of the home page.
+- The extras common to a category (`carte.notes` in `src/i18n/locales`) are not in this file.
+
 ## Built with
 
 - TanStack Start
