@@ -33,9 +33,9 @@ const photos = import.meta.glob<string>("../assets/{brioche,pancakes,cat}-*.webp
   import: "default",
 });
 
-/** Photos sent from locabey.com are in public/carte-photos. */
+/** Photos sent from Locabey Editor are in public/carte-photos. */
 export const isSent = (path: string) => path.startsWith("public/");
 
-/** Address of a photo of content/carte.json: one sent from locabey.com, or one of ours. */
+/** Address of a photo of content/carte.json: one sent from Locabey Editor, or one of ours. */
 export const photoUrl = (path: string) =>
   isSent(path) ? path.slice("public".length) : photos[path.replace(/^src/, "..")];

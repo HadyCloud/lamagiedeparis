@@ -178,7 +178,7 @@ function Index() {
             {SIGNATURE_DISHES.map(({ id, img }) => {
               const dish = dishById(id);
               if (!dish) return null;
-              // A new photo of the dish, sent from locabey.com, is also the one to show here.
+              // A new photo of the dish, sent from Locabey Editor, is also the one to show here.
               const src = dish.photo && isSent(dish.photo.large) ? photoUrl(dish.photo.large) : img;
               return (
                 <div key={id} className="text-center">
