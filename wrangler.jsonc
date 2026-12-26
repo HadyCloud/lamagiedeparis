@@ -1,3 +1,5 @@
 {
-  "name": "lamagiedeparis"
+  "name": "lamagiedeparis",
+  // Cloudflare builds the branches other than main with `wrangler preview`, which needs this block, even empty.
+  "previews": {}
 }

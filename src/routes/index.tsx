@@ -4,6 +4,8 @@ import { useTranslation } from "react-i18next";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Arch, Ornament, SectionHead, Stars, BUSINESS, useReveal } from "@/components/brand";
+import { MenuText } from "@/components/menu-text";
+import { dishById, isSent, menuText, photoUrl, pricesText } from "@/lib/carte";
 import { SITE_URL } from "@/lib/site";
 import { videoUrl } from "@/lib/video-url";
 import heroClip from "@/assets/clip_hero.mp4";
@@ -38,14 +40,16 @@ const CRAVINGS = [
   { n: "IV", img: cravingFraicheurs, key: "fraicheurs", cat: "glacees" },
 ];
 
+/** Dishes of the menu (content/carte.json), which gives their name and price. */
 const SIGNATURE_DISHES = [
-  { img: sigBriocheFromageTresse, categoryId: "brioches", dishKey: "fromageTresse", price: "14,90 €", startRotate: -6 },
-  { img: sigPancakesDubai, categoryId: "pancakes-sucres", dishKey: "dubai", price: "2p 15,00 € · 3p 16,50 €", startRotate: 0 },
-  { img: sigBriochePoulet, categoryId: "brioches", dishKey: "poulet", price: "16,50 €", startRotate: 6 },
+  { id: "brioche-fromage-tresse", img: sigBriocheFromageTresse, startRotate: -6 },
+  { id: "pancakes-dubai", img: sigPancakesDubai, startRotate: 0 },
+  { id: "brioche-poulet", img: sigBriochePoulet, startRotate: 6 },
 ];
 
 function Index() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const lang = i18n.language;
   const ref = useReveal();
   const sigRef = useRef<HTMLElement | null>(null);
   const rating = BUSINESS.rating.replace("/5", "");
@@ -171,16 +175,19 @@ function Index() {
             title={<>{t("home.signature.titlePre")}<em>{t("home.signature.titleEm")}</em>{t("home.signature.titlePost")}</>}
           />
           <div className="relative mt-10 sm:mt-16 grid grid-cols-3 gap-3 sm:gap-8 md:gap-12 max-w-5xl w-full">
-            {SIGNATURE_DISHES.map((d) => {
-              const name = t(`carte.dishes.${d.categoryId}.${d.dishKey}.name`);
+            {SIGNATURE_DISHES.map(({ id, img }) => {
+              const dish = dishById(id);
+              if (!dish) return null;
+              // A new photo of the dish, sent from Locabey Editor, is also the one to show here.
+              const src = dish.photo && isSent(dish.photo.large) ? photoUrl(dish.photo.large) : img;
               return (
-                <div key={d.dishKey} className="text-center">
-                  <Arch src={d.img} alt={name} className="sig-dish-arch aspect-[3/4]" />
+                <div key={id} className="text-center">
+                  <Arch src={src} alt={menuText(dish.name, lang)} className="sig-dish-arch aspect-[3/4]" />
                   <h3 className="display italic mt-3 sm:mt-4 text-sm sm:text-xl md:text-2xl text-[color:var(--cream)] leading-tight">
-                    {name}
+                    <MenuText text={dish.name} />
                   </h3>
                   <div className="mt-1 font-[family-name:var(--font-label)] text-[color:var(--gold)] tracking-[0.1em] sm:tracking-[0.15em] text-[0.65rem] sm:text-sm">
-                    {d.price}
+                    {pricesText(dish, lang)}
                   </div>
                 </div>
               );
