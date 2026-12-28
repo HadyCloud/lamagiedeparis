@@ -108,11 +108,7 @@
       "none": "Aucun plat dans cette catégorie pour le moment."
     },
     "allergens": "Allergènes : la liste des allergènes présents dans nos plats est disponible sur demande. Tous nos plats sont préparés sur place ; des traces peuvent subsister. Prix service compris.",
-    "extras": "Suppléments :",
-    "notes": {
-      "pancakes-sales": "Suppléments : purée d'avocat +3 € · crevettes ou saumon +4 € · œuf poché +1,50 €",
-      "chaudesGlacees": "Suppléments : double shot +0,50 € · lait végétal (avoine, coco, amande) +0,50 € · sirop caramel, vanille ou noisette +0,50 €"
-    }
+    "extras": "Suppléments :"
   },
   "infos": {
     "find": {

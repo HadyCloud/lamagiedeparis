@@ -30,7 +30,9 @@ The menu is `content/carte.json`. The restaurateur edits it in Locabey Editor, h
 - `src/lib/carte-schema.ts` checks the file during the build: when it is not valid the build stops, and the site online does not change.
 - A text without an up-to-date translation shows in French. Hidden dishes and empty categories are not shown.
 - The three dishes of the home page take their name and price from the menu. A new photo sent from Locabey Editor replaces the one of the home page.
-- The extras common to a category (`carte.notes` in `src/i18n/locales`) are not in this file.
+- The extras common to a category are its `note`. The editor shows them on the printed menu, but only an edit of the file changes them.
+- The allergens a dish lists show as icons under it, and with their names at the end of the menu. Icons and names are in `src/lib/allergens.ts`, the same file as in the editor.
+- `content/carte-pdf.css` is the look of the menu the restaurateur prints from the editor. The site does not use it.
 
 ## Built with
 

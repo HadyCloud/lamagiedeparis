@@ -108,11 +108,7 @@
       "none": "No hay platos en esta categoría por el momento."
     },
     "allergens": "Alérgenos: la lista de alérgenos presentes en nuestros platos está disponible bajo petición. Todos nuestros platos se preparan en el local; pueden quedar trazas. Precio con servicio incluido.",
-    "extras": "Suplementos:",
-    "notes": {
-      "pancakes-sales": "Suplementos: puré de aguacate +3 € · gambas o salmón +4 € · huevo escalfado +1,50 €",
-      "chaudesGlacees": "Suplementos: doble shot +0,50 € · leche vegetal (avena, coco, almendra) +0,50 € · sirope de caramelo, vainilla o avellana +0,50 €"
-    }
+    "extras": "Suplementos:"
   },
   "infos": {
     "find": {

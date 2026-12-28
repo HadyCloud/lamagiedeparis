@@ -204,6 +204,11 @@
         "en": "Savory Pancakes",
         "es": "Pancakes Salados"
       },
+      "note": {
+        "fr": "Suppléments : purée d'avocat +3 € · crevettes ou saumon +4 € · œuf poché +1,50 €",
+        "en": "Supplements: avocado purée +€3 · shrimp or salmon +€4 · poached egg +€1.50",
+        "es": "Suplementos: puré de aguacate +3 € · gambas o salmón +4 € · huevo escalfado +1,50 €"
+      },
       "priceLabels": [
         {
           "fr": "2p",
@@ -218,8 +223,7 @@
       ],
       "site": {
         "layout": "food",
-        "photo": "src/assets/cat-pancakes-sales.webp",
-        "note": "pancakes-sales"
+        "photo": "src/assets/cat-pancakes-sales.webp"
       },
       "items": [
         {
@@ -534,11 +538,15 @@
         "en": "Hot Drinks",
         "es": "Bebidas Calientes"
       },
+      "note": {
+        "fr": "Suppléments : double shot +0,50 € · lait végétal (avoine, coco, amande) +0,50 € · sirop caramel, vanille ou noisette +0,50 €",
+        "en": "Supplements: double shot +€0.50 · plant-based milk (oat, coconut, almond) +€0.50 · caramel, vanilla or hazelnut syrup +€0.50",
+        "es": "Suplementos: doble shot +0,50 € · leche vegetal (avena, coco, almendra) +0,50 € · sirope de caramelo, vainilla o avellana +0,50 €"
+      },
       "photos": false,
       "site": {
         "layout": "drink",
-        "photo": "src/assets/cat-chaudes.webp",
-        "note": "chaudesGlacees"
+        "photo": "src/assets/cat-chaudes.webp"
       },
       "items": [
         {
@@ -1009,11 +1017,15 @@
         "en": "Iced Drinks",
         "es": "Bebidas Heladas"
       },
+      "note": {
+        "fr": "Suppléments : double shot +0,50 € · lait végétal (avoine, coco, amande) +0,50 € · sirop caramel, vanille ou noisette +0,50 €",
+        "en": "Supplements: double shot +€0.50 · plant-based milk (oat, coconut, almond) +€0.50 · caramel, vanilla or hazelnut syrup +€0.50",
+        "es": "Suplementos: doble shot +0,50 € · leche vegetal (avena, coco, almendra) +0,50 € · sirope de caramelo, vainilla o avellana +0,50 €"
+      },
       "photos": false,
       "site": {
         "layout": "drink",
-        "photo": "src/assets/cat-glacees.webp",
-        "note": "chaudesGlacees"
+        "photo": "src/assets/cat-glacees.webp"
       },
       "items": [
         {

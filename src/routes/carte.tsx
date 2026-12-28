@@ -3,6 +3,7 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Ornament, SectionHead, useReveal, Arch, BUSINESS } from "@/components/brand";
 import { SITE_URL } from "@/lib/site";
+import { AllergenLegend, DishAllergens } from "@/components/allergens";
 import { MenuText } from "@/components/menu-text";
 import { CATEGORIES, formatPrice, menuText, photoUrl, pricesText } from "@/lib/carte";
 import type { Item } from "@/lib/carte-schema";
@@ -185,6 +186,7 @@ function CartePage() {
                       {d.description ? (
                         <p className="mt-2 text-[color:var(--cream)]/70 text-sm italic"><MenuText text={d.description} /></p>
                       ) : null}
+                      <DishAllergens allergens={d.allergens} />
                       <Extras d={d} className="mt-2 text-[color:var(--gold-light)]/80 text-sm italic" />
                     </div>
                   </article>
@@ -202,16 +204,20 @@ function CartePage() {
                     {d.description ? (
                       <p className="mt-1 text-[color:var(--cream)]/60 text-xs italic"><MenuText text={d.description} /></p>
                     ) : null}
+                    <DishAllergens allergens={d.allergens} />
                     <Extras d={d} className="mt-1 text-[color:var(--gold-light)]/80 text-xs italic" />
                   </div>
                 ))}
               </div>
             )}
 
-            {current.site.note ? (
-              <p className="mt-10 text-xs text-[color:var(--gold-light)]/80 italic">{t(`carte.notes.${current.site.note}`)}</p>
+            {current.note ? (
+              <p className="mt-10 text-xs text-[color:var(--gold-light)]/80 italic">
+                <MenuText text={current.note} />
+              </p>
             ) : null}
 
+            <AllergenLegend />
             <p className="mt-16 text-xs text-[color:var(--cream)]/50 italic border-t border-[color:var(--gold)]/25 pt-6">
               {t("carte.allergens")}
             </p>

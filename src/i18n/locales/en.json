@@ -108,11 +108,7 @@
       "none": "No dishes in this category at the moment."
     },
     "allergens": "Allergens: the list of allergens present in our dishes is available on request. All our dishes are prepared on-site; traces may remain. Prices include service.",
-    "extras": "Supplements:",
-    "notes": {
-      "pancakes-sales": "Supplements: avocado purée +€3 · shrimp or salmon +€4 · poached egg +€1.50",
-      "chaudesGlacees": "Supplements: double shot +€0.50 · plant-based milk (oat, coconut, almond) +€0.50 · caramel, vanilla or hazelnut syrup +€0.50"
-    }
+    "extras": "Supplements:"
   },
   "infos": {
     "find": {
