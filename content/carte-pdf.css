@@ -47,7 +47,7 @@
 .title { position: absolute; left: 0; right: 0; top: 78mm; font-size: 0; }
 .title::before { content: "Tout est fait maison."; font: italic 500 28pt/1 var(--title); color: var(--ink); }
 
-.category { counter-increment: category; margin-bottom: 5mm; }
+.category { margin-bottom: 5mm; }
 .heading { display: flex; flex-wrap: wrap; align-items: center; gap: 0 4mm; padding-bottom: 3.6mm; }
 .heading::before, .heading::after { content: ""; flex: 1 0 10mm; border-top: .25mm solid #c9a24b; }
 .heading::after { order: 1; }
@@ -65,10 +65,10 @@
 
 .dishes { gap: 3.4mm 9mm; }
 .category[data-layout="food"] .dishes { grid-template-columns: 1fr 1fr; }
-.photo { width: 18mm; height: 24mm; border: .4mm solid #c9a24b; border-radius: 9mm 9mm .8mm .8mm; }
+.photo { width: 28mm; height: 36mm; border: .4mm solid #c9a24b; border-radius: 14mm 14mm .8mm .8mm; }
 .line::before { border-color: #c9a24b; }
 .name { font: italic 600 13pt/1.1 var(--title); }
-.price { font: 600 8.6pt/1 var(--label); letter-spacing: .03em; color: #7a4a1f; }
+.price { row-gap: 1mm; font: 600 8.6pt/1 var(--label); letter-spacing: .03em; color: #7a4a1f; }
 .price small { font: inherit; color: var(--accent); }
 .description { font-size: 9pt; font-style: italic; line-height: 1.25; }
 .tags { font: 600 5.8pt/1.6 var(--label); text-transform: uppercase; letter-spacing: .2em; }
