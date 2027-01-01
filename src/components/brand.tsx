@@ -8,11 +8,35 @@ export const BUSINESS = {
   name: "La Magie de Paris",
   tagline: "Salon de brunch & café de spécialité",
   address: "15 rue Dupont des Loges, 75007 Paris",
+  street: "15 rue Dupont des Loges",
+  city: "75007 Paris",
   metro: "École Militaire, ligne 8",
   hours: "Tous les jours, de 9h à 17h",
   phone: "06 98 75 18 86",
   phoneHref: "tel:+33698751886",
   email: "Lamagiedeparis7@gmail.com",
+  /**
+   * Page /mentions-legales. Sources: Annuaire des entreprises, BODACC and VIES, 2027-01-01, to be checked against a
+   * recent Kbis. The company was called LA MAGIE DE PARIS until December 2025.
+   */
+  legal: {
+    company: "RMK",
+    form: "SAS",
+    capital: 1000,
+    siret: "937 495 828 00017",
+    rcs: "RCS Paris 937 495 828",
+    vat: "FR44 937495828",
+    publisher: "Mohammad Alkurdi",
+    /** Consumer mediator the restaurant has joined, required by law (Code de la consommation, L. 616-1). Hidden while null. */
+    mediator: null as { name: string; address: string; url: string } | null,
+    host: {
+      name: "Cloudflare, Inc.",
+      address: "101 Townsend St., San Francisco, CA 94107, USA",
+      phone: "+1 650 319 8930",
+      phoneHref: "tel:+16503198930",
+      url: "https://www.cloudflare.com",
+    },
+  },
   instagram: "@lamagiedeparis7",
   instagramUrl: "https://instagram.com/lamagiedeparis7",
   tiktok: "@lamagiedeparis7",
@@ -252,6 +276,7 @@ export function Footer() {
       </div>
       <div className="mx-auto max-w-7xl px-5 sm:px-8 py-6 hairline flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[color:var(--cream)]/50 font-[family-name:var(--font-label)] uppercase tracking-[0.25em]">
         <span>© {new Date().getFullYear()} La Magie de Paris</span>
+        <Link to="/mentions-legales" className="inline-flex min-h-11 items-center hover:text-[color:var(--gold-light)]">{t("legal.link")}</Link>
         <span>{t("footer.location")}</span>
       </div>
     </footer>

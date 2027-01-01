@@ -152,5 +152,49 @@
         { "q": "¿Se puede privatizar el salón?", "a": "Sí, para eventos por la noche. Escríbanos a Lamagiedeparis7@gmail.com con la fecha y el número de invitados." }
       ]
     }
+  },
+  "legal": {
+    "link": "Aviso legal",
+    "title": "Aviso *legal*",
+    "publisher": "Editor del sitio",
+    "company": "Sociedad",
+    "companyLine": "{form} (sociedad francesa), capital social {capital}",
+    "seat": "Domicilio social",
+    "siret": "Número SIRET",
+    "register": "Registro mercantil",
+    "vat": "IVA intracomunitario",
+    "phone": "Teléfono",
+    "email": "Correo electrónico",
+    "director": "Director de la publicación",
+    "directorRole": "{name}, representante legal de la sociedad",
+    "host": "Alojamiento",
+    "hostName": "Nombre",
+    "address": "Dirección",
+    "website": "Sitio web",
+    "ip": "Propiedad intelectual",
+    "metaTitle": "Aviso legal · La Magie de Paris",
+    "metaDescription": "Editor, alojamiento, datos personales y cookies del sitio de La Magie de Paris.",
+    "ipTexts": [
+      "Los textos, el logotipo, las fotos, la carta y el diseño de este sitio están protegidos. Pertenecen al restaurante o a sus respectivos autores: se prohíbe toda reproducción sin permiso escrito.",
+      "El mapa procede de OpenStreetMap, © los colaboradores de OpenStreetMap, licencia ODbL."
+    ],
+    "data": "Datos personales",
+    "dataIntro": "Este sitio no contiene formularios, publicidad ni herramientas de medición de audiencia. El restaurante no recoge aquí ningún dato sobre ti.",
+    "dataTexts": [
+      "Cuando abres una página, Cloudflare recibe tu dirección IP, necesaria para enviarte el sitio y protegerlo. OpenStreetMap también la recibe cuando se muestra el mapa.",
+      "Cloudflare es una empresa estadounidense: algunos datos pueden tratarse fuera de la Unión Europea, con las garantías que exige el RGPD.",
+      "Puedes solicitar el acceso a tus datos, su rectificación, su supresión, su portabilidad o la limitación de su uso, y oponerte a él. Basta con contactar con el restaurante, cuyos datos figuran al principio de esta página. También puedes reclamar ante la CNIL, la autoridad francesa de protección de datos, en cnil.fr."
+    ],
+    "cookies": "Cookies",
+    "cookiesTexts": [
+      "Este sitio no instala ninguna cookie. Si cambias de idioma, tu navegador recuerda esa elección («lmdp-lang») hasta que la borres. También recuerda tu posición en las páginas («tsr-scroll-restoration»), hasta que cierres la pestaña.",
+      "Cloudflare puede añadir una cookie técnica de seguridad para alejar a los robots. Nada de esto sirve para seguirte: no hace falta tu consentimiento y no aparece ningún aviso."
+    ],
+    "reviews": "Reseñas de clientes",
+    "reviewsText": "La nota mostrada es la de la ficha de Google del restaurante en la fecha de consulta. El restaurante no ha comprobado que los autores de las reseñas hayan acudido al local.",
+    "mediation": "Mediación de consumo",
+    "mediationText": "En caso de litigio, contacta primero con el restaurante. Si no hay solución, puedes acudir gratuitamente a su mediador de consumo.",
+    "mediator": "Mediador",
+    "prevail": "Si hay diferencias entre las traducciones, prevalece la versión francesa."
   }
 }
