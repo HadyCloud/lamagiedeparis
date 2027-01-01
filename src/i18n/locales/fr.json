@@ -73,15 +73,7 @@
     },
     "reviews": {
       "eyebrow": "Ils en parlent",
-      "suffix": "sur {{count}} avis",
-      "testimonials": [
-        { "name": "Camille R.", "body": "Le décor est à couper le souffle. On se croit dans un conte parisien. La brioche saumon est divine." },
-        { "name": "Sofia K.", "body": "Le meilleur cappuccino du 7ᵉ, et un accueil d'une gentillesse rare. Un incontournable." },
-        { "name": "Louis M.", "body": "Les pancakes Dubaï sont une révélation. J'y retourne dès demain matin." },
-        { "name": "Inès B.", "body": "Un salon magnifique, feutré, tout est fait maison. Coup de cœur." },
-        { "name": "Théo D.", "body": "Ambiance velours et dorures, café de spécialité impeccable. Bravo." },
-        { "name": "Nour A.", "body": "Comme un salon de Damas transporté à Paris. Merveilleux." }
-      ]
+      "suffix": "sur {{count}} avis"
     },
     "find": {
       "eyebrow": "Nous trouver",

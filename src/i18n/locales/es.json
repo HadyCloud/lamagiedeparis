@@ -73,15 +73,7 @@
     },
     "reviews": {
       "eyebrow": "Hablan de Nosotros",
-      "suffix": "de {{count}} reseñas",
-      "testimonials": [
-        { "name": "Camille R.", "body": "La decoración quita el aliento. Se siente como un cuento parisino. La brioche de salmón es divina." },
-        { "name": "Sofia K.", "body": "El mejor capuchino del distrito 7, y una acogida de una amabilidad poco común. Imprescindible." },
-        { "name": "Louis M.", "body": "Los pancakes Dubái son una revelación. Vuelvo mañana mismo por la mañana." },
-        { "name": "Inès B.", "body": "Un salón precioso y acogedor, todo casero. Un flechazo total." },
-        { "name": "Théo D.", "body": "Ambiente de terciopelo y dorados, café de especialidad impecable. Bravo." },
-        { "name": "Nour A.", "body": "Como un salón de Damasco trasladado a París. Maravilloso." }
-      ]
+      "suffix": "de {{count}} reseñas"
     },
     "find": {
       "eyebrow": "Cómo Encontrarnos",

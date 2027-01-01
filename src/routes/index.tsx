@@ -54,7 +54,6 @@ function Index() {
   const sigRef = useRef<HTMLElement | null>(null);
   const rating = BUSINESS.rating.replace("/5", "");
   const reviewCount = BUSINESS.reviewCount;
-  const testimonials = t("home.reviews.testimonials", { returnObjects: true }) as { name: string; body: string }[];
 
   useEffect(() => {
     if (!sigRef.current) return;
@@ -251,19 +250,6 @@ function Index() {
           >
             {t("common.reviewButton")}
           </a>
-        </div>
-        <div className="mt-16 overflow-hidden">
-          <div className="reviews-track">
-            {testimonials.concat(testimonials.slice(0, 3)).map((r, i) => (
-              <figure key={i} className="w-[230px] sm:w-[380px] shrink-0 border-t border-b border-[color:var(--garnet-mid)]/25 py-8 px-2">
-                <Stars />
-                <blockquote className="mt-3 display italic text-lg sm:text-xl text-[color:var(--ink)] leading-snug line-clamp-3">
-                  « {r.body} »
-                </blockquote>
-                <figcaption className="mt-4 eyebrow !text-[color:var(--garnet-mid)]">{r.name}</figcaption>
-              </figure>
-            ))}
-          </div>
         </div>
       </section>
 

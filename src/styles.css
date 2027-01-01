@@ -254,17 +254,6 @@
   .ticker-track { animation: none; }
 }
 
-/* ---------- Reviews strip ---------- */
-.reviews-track {
-  display: inline-flex;
-  gap: 3rem;
-  animation: ticker 60s linear infinite;
-  padding-left: 3rem;
-}
-@media (prefers-reduced-motion: reduce) {
-  .reviews-track { animation: none; flex-wrap: wrap; padding-left: 0; }
-}
-
 /* ---------- Fade / rise on scroll ---------- */
 .rise {
   opacity: 0;

@@ -73,15 +73,7 @@
     },
     "reviews": {
       "eyebrow": "What They're Saying",
-      "suffix": "from {{count}} reviews",
-      "testimonials": [
-        { "name": "Camille R.", "body": "The décor is breathtaking. It feels like a Parisian fairy tale. The salmon brioche is divine." },
-        { "name": "Sofia K.", "body": "The best cappuccino in the 7th, and a rare kind of warm welcome. A must-visit." },
-        { "name": "Louis M.", "body": "The Dubai pancakes are a revelation. I'm going back again tomorrow morning." },
-        { "name": "Inès B.", "body": "A beautiful, cozy salon, everything homemade. Absolutely loved it." },
-        { "name": "Théo D.", "body": "Velvet and gilded ambiance, impeccable specialty coffee. Bravo." },
-        { "name": "Nour A.", "body": "Like a Damascus salon transported to Paris. Wonderful." }
-      ]
+      "suffix": "from {{count}} reviews"
     },
     "find": {
       "eyebrow": "Find Us",
